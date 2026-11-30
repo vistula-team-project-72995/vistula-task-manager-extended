@@ -43,5 +43,5 @@ The application uses a PostgreSQL database hosted on Supabase with two tables:
 
 ## Team Collaboration (Pull Requests)
 
-- **Partner's PR (added `statistics.html` to this repository):** <PASTE_PR_1_URL_HERE>
-- **My PR (added `statistics.html` to partner's repository):** <PASTE_PR_2_URL_HERE>
+- **Partner's PR (added `statistics.html` to this repository):** https://github.com/vistula-team-project-72995/vistula-task-manager-extended/pull/1
+- **My PR (added `statistics.html` to partner's repository):** https://github.com/73454tughan/vistula-task-manager-extended/pull/2
